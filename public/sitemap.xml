@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <!-- Main Pages -->
+  <url>
+    <loc>https://gmmotosnanuque.com.br/</loc>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://gmmotosnanuque.com.br/motos</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://gmmotosnanuque.com.br/seminovas</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://gmmotosnanuque.com.br/oficina</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://gmmotosnanuque.com.br/sobre</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://gmmotosnanuque.com.br/contato</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://gmmotosnanuque.com.br/politica-de-privacidade</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <!-- Motos Seminovas com Imagens para Indexação Google Imagens -->
+  <url>
+    <loc>https://gmmotosnanuque.com.br/seminovas/yamaha-fazer-fz15-abs-2024</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://gmmotosnanuque.com.br/images/seminovas/Fz15-2024-foto-1.webp</image:loc>
+      <image:title>Moto seminova Yamaha Fazer FZ15 ABS 2024 Vermelha Metálica na GM Motos Nanuque MG</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://gmmotosnanuque.com.br/images/seminovas/Fz15-2024-foto-2.webp</image:loc>
+      <image:title>Foto frontal Yamaha Fazer FZ15 ABS 2024 projetor LED</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gmmotosnanuque.com.br/seminovas/yamaha-fazer-fz25-abs-2022</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://gmmotosnanuque.com.br/images/seminovas/Fz25-2022-foto-1.webp</image:loc>
+      <image:title>Moto seminova Yamaha Fazer FZ25 ABS 2022 Azul Racing Blue na GM Motos Nanuque MG</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://gmmotosnanuque.com.br/images/seminovas/Fz25-2022-foto-2.webp</image:loc>
+      <image:title>Foto frontal Yamaha Fazer FZ25 ABS 2022 revisada com garantia</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gmmotosnanuque.com.br/seminovas/honda-pop-100</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://gmmotosnanuque.com.br/images/seminovas/pop-100.webp</image:loc>
+      <image:title>Moto seminova Honda Pop 100 2018 Vermelha econômica na GM Motos Nanuque MG</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gmmotosnanuque.com.br/seminovas/yamaha-crypton-115-ed</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://gmmotosnanuque.com.br/images/seminovas/Yamaha-Crypton-foto-1.webp</image:loc>
+      <image:title>Moto seminova Yamaha Crypton 115 ED 2011 Preta com partida elétrica na GM Motos Nanuque MG</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://gmmotosnanuque.com.br/images/seminovas/Yamaha-Crypton-foto-2.webp</image:loc>
+      <image:title>Detalhe Yamaha Crypton 115 ED 2011 Preta revisada na GM Motos Nanuque MG</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gmmotosnanuque.com.br/seminovas/honda-biz-125-es-2009</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://gmmotosnanuque.com.br/images/seminovas/bis-2009.webp</image:loc>
+      <image:title>Moto seminova Honda Biz 125 ES 2009 com partida elétrica na GM Motos Nanuque MG</image:title>
+    </image:image>
+  </url>
+
+  <!-- Yamaha 0km (19 Models) -->
+  <url><loc>https://gmmotosnanuque.com.br/motos/neos-connected</loc><priority>0.8</priority></url>
+  <url><loc>https://gmmotosnanuque.com.br/motos/zr-hybrid-connected</loc><priority>0.8</priority></url>
+  <url><loc>https://gmmotosnanuque.com.br/motos/fluo-abs-hybrid-connected</loc><priority>0.8</priority></url>
+  <url><loc>https://gmmotosnanuque.com.br/motos/aerox-abs-connected</loc><priority>0.8</priority></url>
+  <url><loc>https://gmmotosnanuque.com.br/motos/nmax-abs-connected</loc><priority>0.8</priority></url>
+  <url><loc>https://gmmotosnanuque.com.br/motos/xmax-300-connected</loc><priority>0.8</priority></url>
+  <url><loc>https://gmmotosnanuque.com.br/motos/factor</loc><priority>0.8</priority></url>
+  <url><loc>https://gmmotosnanuque.com.br/motos/factor-dx</loc><priority>0.8</priority></url>
+  <url><loc>https://gmmotosnanuque.com.br/motos/fz15-abs-connected</loc><priority>0.8</priority></url>
+  <url><loc>https://gmmotosnanuque.com.br/motos/fz25-connected</loc><priority>0.8</priority></url>
+  <url><loc>https://gmmotosnanuque.com.br/motos/crosser-150-s-abs</loc><priority>0.8</priority></url>
+  <url><loc>https://gmmotosnanuque.com.br/motos/crosser-150-z-abs</loc><priority>0.8</priority></url>
+  <url><loc>https://gmmotosnanuque.com.br/motos/lander-connected</loc><priority>0.8</priority></url>
+  <url><loc>https://gmmotosnanuque.com.br/motos/tenere-700</loc><priority>0.8</priority></url>
+  <url><loc>https://gmmotosnanuque.com.br/motos/r15-abs</loc><priority>0.8</priority></url>
+  <url><loc>https://gmmotosnanuque.com.br/motos/r3-abs-connected</loc><priority>0.8</priority></url>
+  <url><loc>https://gmmotosnanuque.com.br/motos/mt-03-connected</loc><priority>0.8</priority></url>
+  <url><loc>https://gmmotosnanuque.com.br/motos/mt-07-connected</loc><priority>0.8</priority></url>
+  <url><loc>https://gmmotosnanuque.com.br/motos/tt-r-230</loc><priority>0.8</priority></url>
+</urlset>

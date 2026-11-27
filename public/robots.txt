@@ -1,0 +1,62 @@
+# =========================================================================
+# Robots.txt - GM Motos Nanuque - Loja Multimarcas e Oficina Especializada
+# Otimizado para Motores de Busca Tradicionais e Inteligências Artificiais
+# (Google, Bing, ChatGPT/OpenAI, Gemini/Google, Copilot, Perplexity, Claude)
+# =========================================================================
+
+# Todos os Rastreadores Gerais
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api/
+
+# OpenAI / ChatGPT / ChatGPT Search
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+# Google Search & Google Gemini / AI Overviews
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+Allow: /images/
+Allow: /images/seminovas/
+Allow: /images/motos/
+
+User-agent: Google-Extended
+Allow: /
+
+# Microsoft Bing & Microsoft Copilot
+User-agent: Bingbot
+Allow: /
+
+User-agent: msnbot
+Allow: /
+
+# Perplexity AI
+User-agent: PerplexityBot
+Allow: /
+
+# Anthropic / Claude
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+# Apple Intelligence
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Sitemap Oficial
+Sitemap: https://gmmotosnanuque.com.br/sitemap.xml

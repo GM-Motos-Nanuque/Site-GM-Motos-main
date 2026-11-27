@@ -1,0 +1,6 @@
+{
+  "name": "GM Motos - Yamaha Nanuque MG",
+  "description": "Site institucional e comercial da GM Motos em Nanuque-MG: catálogo de motos Yamaha 0km, seminovas com garantia, oficina e peças originais.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
